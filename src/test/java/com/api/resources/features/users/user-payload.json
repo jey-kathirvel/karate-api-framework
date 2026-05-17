@@ -1,0 +1,22 @@
+{
+  "name": "Test User",
+  "username": "testuser",
+  "email": "testuser@example.com",
+  "address": {
+    "street": "123 Test Street",
+    "suite": "Apt 1",
+    "city": "Test City",
+    "zipcode": "12345-6789",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "testuser.org",
+  "company": {
+    "name": "Test Company Inc",
+    "catchPhrase": "Multi-layered client-server",
+    "bs": "harness real-time e-markets"
+  }
+}
